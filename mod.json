@@ -1,0 +1,14 @@
+{
+  "geode": ">=4.0.0",
+  "gd": {
+    "win": ">=2.2",
+    "android": ">=2.2",
+    "mac": ">=2.2",
+    "ios": ">=2.2"
+  },
+  "id": "example.gd_versus_mod",
+  "name": "GD Versus Mod Demo",
+  "version": "v0.1.0",
+  "developer": "GD Versus Mod contributors",
+  "description": "Uncompiled starter scaffold for GD Versus Mod."
+}
